@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pink Fashion - Tienda de Ropa</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background-color: #fff5f8;
+      color: #4a2e3f;
+    }
+
+    header {
+      background: linear-gradient(to right, #fcb7d4, #f887bc);
+      color: white;
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.8em;
+    }
+
+    nav {
+      background-color: #fde0ea;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #822e5d;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .productos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .producto {
+      background: #ffeef4;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .producto img {
+      width: 100%;
+      border-radius: 8px;
+    }
+
+    .producto h3 {
+      margin: 10px 0 5px;
+    }
+
+    .producto p {
+      margin: 5px 0;
+    }
+
+    footer {
+      background-color: #fcb7d4;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Pink Fashion</h1>
+    <p>Moda con estilo y actitud 💕</p>
+  </header>
+
+  <nav>
+    <a href="#productos">Productos</a>
+    <a href="#nosotros">Sobre Nosotros</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="productos">
+    <h2>🛍️ Nuestras Prendas</h2>
+    <div class="productos">
+      <div class="producto">
+        <img src="https://via.placeholder.com/250x200.png?text=Vestido+Rosa" alt="Vestido Rosa">
+        <h3>Vestido Rosa Floral</h3>
+        <p>Fresco, elegante y femenino</p>
+        <p><strong>$85.000</strong></p>
+      </div>
+      <div class="producto">
+        <img src="https://via.placeholder.com/250x200.png?text=Blusa+Encaje" alt="Blusa de encaje">
+        <h3>Blusa Encaje Blanco</h3>
+        <p>Perfecta para ocasiones especiales</p>
+        <p><strong>$45.000</strong></p>
+      </div>
+      <div class="producto">
+        <img src="https://via.placeholder.com/250x200.png?text=Jean+Skinny" alt="Jean">
+        <h3>Jean Skinny Azul</h3>
+        <p>Ajustado, cómodo y a la moda</p>
+        <p><strong>$70.000</strong></p>
+      </div>
+      <div class="producto">
+        <img src="https://via.placeholder.com/250x200.png?text=Chaqueta+Rosa" alt="Chaqueta">
+        <h3>Chaqueta Rosa Pastel</h3>
+        <p>Ideal para días frescos</p>
+        <p><strong>$95.000</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="nosotros">
+    <h2>✨ Sobre Nosotros</h2>
+    <p><strong>Pink Fashion</strong> nació de la pasión por la moda femenina, los detalles delicados y los colores que empoderan. Somos una tienda enfocada en brindar prendas cómodas, modernas y con estilo para mujeres auténticas y seguras de sí mismas.</p>
+    <p>Nos inspira lo rosado, lo chic y lo elegante. Cada prenda es elegida con amor y pensada para hacerte sentir especial en tu día a día.</p>
+  </section>
+
+  <section id="contacto">
+    <h2>📲 Contáctanos</h2>
+    <p><strong>Correo:</strong> contacto@pinkfashion.com</p>
+    <p><strong>WhatsApp:</strong> +57 310 456 7890</p>
+    <p><strong>Instagram:</strong> <a href="#">@pinkfashion.co</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Pink Fashion. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
